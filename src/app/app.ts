@@ -1,12 +1,13 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
+import {PlayingCard} from '../../public/img/compenents/playing-card/playing-card';
+
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
-  templateUrl: './app.html',
-  styleUrl: './app.css'
+ standalone:true,
+  imports:[PlayingCard],
+  templateUrl:'./app.html' //pour pouvoir affiché
 })
 export class App {
-  protected readonly title = signal('PLAYING-CARDS');
+
 }

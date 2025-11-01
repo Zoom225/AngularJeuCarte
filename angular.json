@@ -5,7 +5,15 @@
   "projects": {
     "PLAYING-CARDS": {
       "projectType": "application",
-      "schematics": {},
+      "schematics": {
+        "@schematics/angular:component": {
+          "prefix": "app",
+          "style": "scss",
+          "skipTests": true,
+          "standalone": true
+        }
+      }
+    ,
       "root": "",
       "sourceRoot": "src",
       "prefix": "app",
