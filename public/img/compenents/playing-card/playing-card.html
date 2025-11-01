@@ -1,0 +1,63 @@
+<!-- Carte globale -->
+<div id="card" class="block w-[250px] p-[10px] rounded-[10px] shadow-lg bg-gray-300">
+  <!-- Conteneur interne (fond jaune) -->
+  <div id="inside" class="p-[5px] bg-amber-300 rounded-[8px]">
+
+    <!-- En-tête de la carte : nom + HP -->
+    <header class="flex text-base font-bold mb-[5px]">
+
+      <!-- Partie gauche : nom du monstre -->
+      <div class="left flex w-1/2 items-center">
+        <div id="name">My Monster</div>
+      </div>
+
+      <!-- Partie droite : HP + icône énergie -->
+      <div class="right flex w-1/2 flex-row items-center justify-end gap-[10px]">
+        <div id="hp" class="align-middle">40 HP</div>
+        <img src="/img/1boy.jpg" alt="energy" class="align-middle w-[15px] h-[15px]" />
+      </div>
+
+    </header>
+
+    <!-- Zone de l'image du monstre -->
+    <figure id="art" class="m-0 p-0 w-full bg-gray-50 rounded-[5px] overflow-hidden">
+      <!-- Image principale (art Pokémon) -->
+      <img src="/img/2pretzel.jpg" class="w-full h-[175px] object-cover" alt="monster image" />
+      <!-- Légende sous l'image -->
+      <figcaption class="text-center text-sm pb-[5px]">
+        N°025 Monster
+      </figcaption>
+    </figure>
+
+    <!-- Section des capacités/attaques -->
+    <div id="capacites" class="flex flex-col justify-center min-h-[100px]">
+
+      <!-- Bloc de capacité -->
+      <div class="capacity flex flex-col my-[10px]">
+
+        <!-- Ligne principale : énergie + nom de l'attaque + dégâts -->
+        <div class="main flex flex-row gap-[10px] font-bold">
+          <!-- Icônes énergie + nom attaque + dégâts -->
+          <div class="cost flex gap-[5px] items-center grow">
+
+            <!-- Icones énergie de l'attaque -->
+            <img src="/img/1boy.jpg" class="w-[15px] h-[15px]" alt="">
+            <img src="/img/1boy.jpg" class="w-[15px] h-[15px]" alt="">
+
+            <!-- Nom de l'attaque -->
+            <div class="name grow">Geo Impact</div>
+            <!-- Dégâts -->
+            <div class="damage">60</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Texte de description général (bas de carte) -->
+  <div class="description text-sm mt-[5px]">
+    Kangoute Angular dans la zone de jeux de carte pour comprendre certaines options de développement Angular.
+  </div>
+</div>
